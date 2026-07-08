@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>shop · flurikitsu 🌸</title>
+<meta name="description" content="the flower shop. 18+ only." />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<!-- ================= AGE GATE ================= -->
+<div id="agegate">
+  <div class="box">
+    <div class="logo-flower">🌸</div>
+    <h1>are you 18 or older?</h1>
+    <p>this shop has adult (18+) content for sale. you have to be an adult to come in 🌷</p>
+    <div class="gate-btns">
+      <button class="btn" onclick="enterSite()">yes, i'm 18+ 🌷</button>
+      <a class="btn ghost" href="https://www.google.com">no, take me back</a>
+    </div>
+  </div>
+</div>
+
+<!-- ================= SITE ================= -->
+<main id="site" class="hidden">
+
+  <!-- always-visible dm button -->
+  <a class="shop-fab" href="https://t.me/flurikitsu" target="_blank" rel="noopener">💌 dm me</a>
+
+  <div class="wrap topbar">
+    <a href="index.html">← back home</a>
+  </div>
+
+  <header>
+    <div class="wrap">
+      <div class="logo-flower">🌸</div>
+      <h1>the flower shop</h1>
+      <p class="tag">pick a category to see what's blooming 💜</p>
+      <div class="pride-bar"></div>
+    </div>
+  </header>
+
+  <!-- CATEGORIES -->
+  <section>
+    <div class="wrap">
+      <div class="cat-grid">
+        <button class="cat-card" onclick="openModal('videos')">
+          <div class="cat-emoji">🎬</div>
+          <h3>videos &amp; pictures</h3>
+          <p>ready-made clips and pics, pick a flower and unlock</p>
+          <span class="open-hint">tap to browse →</span>
+        </button>
+        <button class="cat-card" onclick="openModal('personal')">
+          <div class="cat-emoji">🎀</div>
+          <h3>personal items</h3>
+          <p>worn, personal &amp; made-to-order. a little piece of me</p>
+          <span class="open-hint">tap to browse →</span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap">
+      <div class="pride-bar"></div>
+      <p>🌸 flurikitsu's flower shop · 18+ only 🌸</p>
+      <p style="margin-top:8px;">
+        <a href="https://t.me/+49YxYK-neclmN2Zh" target="_blank" rel="noopener">channel</a> ·
+        <a href="https://t.me/flurikitsu" target="_blank" rel="noopener">dm me</a>
+      </p>
+      <p style="margin-top:14px; font-size:0.8rem; opacity:0.7;">all buyers must be 18 or older. by buying you confirm you're of legal adult age.</p>
+    </div>
+  </footer>
+
+</main>
+
+<!-- ================= POP-UP MODAL ================= -->
+<div class="modal-overlay" id="overlay" onclick="closeModal(event)">
+  <div class="modal">
+    <button class="modal-close" onclick="closeModal()" aria-label="close">×</button>
+
+    <!-- videos & pictures -->
+    <div class="cat-content" id="cat-videos">
+      <h2>videos &amp; pictures 🎬</h2>
+      <p class="sub">each flower is a ready-made set. here's what unlocks 💜</p>
+      <div class="menu">
+
+        <div class="card tier">
+          <span class="type">🎬 video</span>
+          <div class="flower">🌷</div>
+          <h3>tulip</h3>
+          <div class="price">$9.99 <small>/ set</small></div>
+          <ul>
+            <li>a twerking video 🍑</li>
+            <li>made just for you</li>
+            <li>sent straight to your dms</li>
+          </ul>
+        </div>
+
+        <div class="card tier">
+          <span class="type">🎬 video</span>
+          <div class="flower">🌻</div>
+          <h3>sunflower</h3>
+          <div class="price">$12.99 <small>/ set</small></div>
+          <ul>
+            <li>a cheeky squatting clip 😏</li>
+            <li>teasing angles all over</li>
+            <li>sent privately</li>
+          </ul>
+        </div>
+
+        <div class="card tier featured">
+          <div class="ribbon">spiciest</div>
+          <span class="type">🎬 video</span>
+          <div class="flower">🌹</div>
+          <h3>red rose</h3>
+          <div class="price">$19.99 <small>/ set</small></div>
+          <ul>
+            <li>my most intimate video 🔥</li>
+            <li>me playing with myself</li>
+            <li>the full thing</li>
+          </ul>
+        </div>
+
+        <div class="card tier">
+          <span class="type">📷 photo</span>
+          <div class="flower">🌸</div>
+          <h3>cherry blossom</h3>
+          <div class="price">$6.99 <small>/ photo</small></div>
+          <ul>
+            <li>a playful back-angle photo</li>
+            <li>arched just right 😳</li>
+            <li>hi-res pic</li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- personal items -->
+    <div class="cat-content hidden" id="cat-personal">
+      <h2>personal items 🎀</h2>
+      <p class="sub">worn &amp; made-to-order little things, just for you 💜</p>
+      <div class="menu">
+
+        <div class="card tier">
+          <span class="type">🎀 worn</span>
+          <div class="flower">🧦</div>
+          <h3>worn socks</h3>
+          <div class="price">$16.99 <small>+ shipping</small></div>
+          <ul>
+            <li>worn just for you</li>
+            <li>sealed &amp; sent your way</li>
+            <li>tell me how long to wear them 😳</li>
+          </ul>
+        </div>
+
+        <div class="card tier">
+          <span class="type">🎀 worn</span>
+          <div class="flower">💗</div>
+          <h3>worn panties</h3>
+          <div class="price">$26.99 <small>+ shipping</small></div>
+          <ul>
+            <li>worn &amp; sealed 💕</li>
+            <li>your little keepsake</li>
+            <li>choose the style</li>
+          </ul>
+        </div>
+
+        <div class="card tier featured">
+          <div class="ribbon">custom</div>
+          <span class="type">✨ made to order</span>
+          <div class="flower">🎥</div>
+          <h3>custom video</h3>
+          <div class="price">$X</div>
+          <ul>
+            <li>tell me exactly what you want 🔥</li>
+            <li>made just for you</li>
+            <li>dm to arrange</li>
+          </ul>
+        </div>
+
+        <div class="card tier">
+          <span class="type">✨ made to order</span>
+          <div class="flower">📸</div>
+          <h3>custom photo set</h3>
+          <div class="price">$X</div>
+          <ul>
+            <li>your idea, shot just for you</li>
+            <li>as many pics as you like</li>
+            <li>dm to arrange</li>
+          </ul>
+        </div>
+
+      </div>
+      <div class="note" style="margin-top:22px; text-align:center;">
+        <b>heads up:</b> worn items are priced before shipping. shipping is estimated once you send me your shipping info. customs &amp; the rest are sorted over dm 💜
+      </div>
+      <div style="text-align:center; margin-top:20px;">
+        <a class="btn" href="https://t.me/flurikitsu" target="_blank" rel="noopener">message me 💌</a>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<script src="app.js"></script>
+<script>
+  function openModal(cat) {
+    document.getElementById('cat-videos').classList.toggle('hidden', cat !== 'videos');
+    document.getElementById('cat-personal').classList.toggle('hidden', cat !== 'personal');
+    document.getElementById('overlay').classList.add('show');
+    document.body.style.overflow = 'hidden';
+  }
+  function closeModal(e) {
+    // only close on backdrop click, the × button, or Esc
+    if (e && e.target && e.target.closest('.modal') && !e.target.closest('.modal-close')) return;
+    document.getElementById('overlay').classList.remove('show');
+    document.body.style.overflow = '';
+  }
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeModal(); });
+</script>
+</body>
+</html>
